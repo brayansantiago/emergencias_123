@@ -65,4 +65,3 @@ Este repositorio reúne el desarrollo para procesar y analizar 24 meses de regis
 
 ### Validación en Databricks (24 meses, 4 tablas Delta `OK 100%`)
 ![Reconciliación y métricas en Databricks](evidencias/databricks/05_reconciliacion_y_metricas_databricks.png)
-"# emergencias_123" 

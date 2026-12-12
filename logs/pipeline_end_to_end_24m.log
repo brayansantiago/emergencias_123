@@ -1,0 +1,10 @@
+2026-12-12 01:32:32,059 | INFO     | <cell line: 0> | Entorno=Google Colab | Spark=3.5.4 | Núcleos=2 | shuffle.partitions=6 | RAM=12.67 GB | Base=/content/BigData_Emergencias_123_Final
+2026-12-12 01:32:37,386 | INFO     | discover_resources | Recursos CSV descubiertos vía API CKAN: 86
+2026-12-12 01:32:37,542 | INFO     | ingest_raw_months | Ingesta Raw finalizada: 24 meses (25.72 MB) en 5.45s [emergencias_202411.csv .. emergencias_202610.csv].
+2026-12-12 01:32:48,586 | INFO     | promote_raw_to_processed | Staging UTF-8 completado (24 archivos, 243,924 filas en 10.76s).
+2026-12-12 01:32:51,190 | INFO     | promote_raw_to_processed | Escribiendo Parquet particionado en /content/BigData_Emergencias_123_Final/processed...
+2026-12-12 01:33:40,297 | INFO     | promote_raw_to_processed | Escritura Parquet completada en 49.11s.
+2026-12-12 01:33:42,378 | INFO     | promote_raw_to_processed | Promoción Raw -> Processed finalizada en 64.55s | Raw=243,924 | Processed=243,063 | Particiones (año/mes)=25 | Shuffle=6
+2026-12-12 01:34:53,489 | INFO     | promote_processed_to_curated | Promoción Processed -> Curated finalizada en 71.03s (4 tablas Delta reconciliadas al 100%).
+2026-12-12 01:34:57,534 | INFO     | promote_processed_to_curated | Zonas processed y curated respaldadas en Drive: /content/drive/MyDrive/BigData_Emergencias_123_Final
+2026-12-12 01:35:19,465 | INFO     | <cell line: 0> | Dataset para dashboard listo: 243,063 registros (2024-11-01 a 2026-11-01).

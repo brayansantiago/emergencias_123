@@ -15,3 +15,9 @@ Registro visual de la ejecución del cuaderno `notebooks/pipeline_end_to_end_123
 
 ## 4. Controles de filtrado interactivos y tarjetas KPI
 ![Filtros y tarjetas KPI en Colab](colab/04_filtros_y_kpis_colab.png)
+
+## 5. Estructura de zonas en disco local y respaldo en Google Drive
+
+En Google Colab, Spark escribe inicialmente `processed` y `curated` en el disco local temporal (`/content/BigData_Emergencias_123_Final`) para evitar bloqueos y latencia al escribir sobre Drive, y al finalizar sincroniza todas las zonas (`raw`, `processed`, `curated` y `resultados`) en `MyDrive/BigData_Emergencias_123_Final`.
+
+![Estructura de zonas en Colab y Google Drive](colab/05_estructura_zonas_drive_colab.png)

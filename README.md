@@ -20,6 +20,8 @@ Este repositorio reúne el desarrollo para procesar y analizar 24 meses de regis
 │   └── pipeline_end_to_end_123.ipynb
 ├── logs/
     └── pipeline_end_to_end_24m.log
+├── documentacion/
+    └── Marco_Procesamiento_Emergencias_123.pdf
 ```
 
 > Los archivos de datos (`raw/`, `processed/` y `curated/`) no se suben al repositorio; el cuaderno los descarga y genera automáticamente en cada ejecución.
